@@ -1,0 +1,12 @@
+body {
+    background-color: lightblue;
+}
+h1{
+    color: rgb(218, 40, 40);
+}
+img {
+  width: 400px;
+  height: 300px;
+  display: block;
+  margin: auto;
+}

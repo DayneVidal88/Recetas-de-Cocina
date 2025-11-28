@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Actividad M2 L6</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; }
+    ul { margin-top: 10px; }
+    button { margin-top: 15px; }
+  </style>
+</head>
+<body>
+
+  <h1>Actividad M2 L6</h1>
+
+  <ul id="miLista">
+    <li>Elemento 1</li>
+    <li>Elemento 2</li>
+    <li>Elemento 3</li>
+  </ul>
+
+  <button id="toggleBtn" class="btn btn-primary">Ocultar lista</button>
+
+  <p class="d-flex gap-3" style="margin-top:20px;">
+
+    <button id="tooltipBtn" type="button" class="btn btn-secondary" 
+            data-bs-toggle="tooltip" data-bs-placement="right" 
+            title="Soy un tooltip de Bootstrap">
+      Pasa el mouse sobre mí
+    </button>
+
+    <button type="button" class="btn btn-success" data-bs-toggle="modal" data-bs-target="#miModal">
+      Abrir Modal
+    </button>
+  </p>
+
+  <div class="modal fade" id="miModal" tabindex="-1" aria-labelledby="miModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title" id="miModalLabel">Información adicional</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          Este es un modal de Bootstrap. Con esto se pueden mostrar detalles extras!
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+  <script src="codigo.js"></script>
+</body>
+</html>

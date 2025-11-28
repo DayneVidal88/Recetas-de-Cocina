@@ -1,0 +1,13 @@
+.container {
+    background-color: lightblue;
+    text-align: center;
+    margin: auto;
+}
+h1{
+    color: rgb(218, 40, 40);
+}
+.img-fluid{
+  width: 400px;
+  height: 300px;
+  object-fit: cover; /**Con el Object-fit:cover; solucione la distorción de la imagen y asi mantener el encuadre.**/
+} 
